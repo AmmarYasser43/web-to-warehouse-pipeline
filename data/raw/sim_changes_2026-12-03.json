@@ -1,0 +1,910 @@
+{
+    "price_changed": [
+        {
+            "URL": "https://books.toscrape.com/catalogue/hystopia-a-novel_523/index.html",
+            "Title": "Hystopia: A Novel",
+            "old_price": 21.96,
+            "new_price": 19.5
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-husbands-secret_256/index.html",
+            "Title": "The Husband's Secret",
+            "old_price": 52.51,
+            "new_price": 48.82
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-paris-wife_269/index.html",
+            "Title": "The Paris Wife",
+            "old_price": 36.8,
+            "new_price": 40.75
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-case-for-christ-cases-for-christianity_234/index.html",
+            "Title": "The Case for Christ (Cases for Christianity)",
+            "old_price": 47.84,
+            "new_price": 39.34
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-exiled_247/index.html",
+            "Title": "The Exiled",
+            "old_price": 43.45,
+            "new_price": 49.04
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/shobu-samurai-project-aryoku-3_830/index.html",
+            "Title": "Shobu Samurai, Project Aryoku (#3)",
+            "old_price": 29.06,
+            "new_price": 32.61
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-testament-of-mary_765/index.html",
+            "Title": "The Testament of Mary",
+            "old_price": 52.67,
+            "new_price": 50.59
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/peak-secrets-from-the-new-science-of-expertise_389/index.html",
+            "Title": "Peak: Secrets from the New Science of Expertise",
+            "old_price": 16.28,
+            "new_price": 13.46
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/ash_123/index.html",
+            "Title": "Ash",
+            "old_price": 22.06,
+            "new_price": 25.71
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/legend-legend-1_184/index.html",
+            "Title": "Legend (Legend #1)",
+            "old_price": 43.69,
+            "new_price": 44.86
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/ready-player-one_209/index.html",
+            "Title": "Ready Player One",
+            "old_price": 19.07,
+            "new_price": 20.73
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/first-steps-for-new-christians-print-edition_808/index.html",
+            "Title": "First Steps for New Christians (Print Edition)",
+            "old_price": 29.0,
+            "new_price": 25.67
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/sister-dear_485/index.html",
+            "Title": "Sister Dear",
+            "old_price": 40.2,
+            "new_price": 40.19
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-three-searches-meaning-and-the-story_649/index.html",
+            "Title": "The Three Searches, Meaning, and the Story",
+            "old_price": 13.33,
+            "new_price": 15.38
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/fun-home-a-family-tragicomic_428/index.html",
+            "Title": "Fun Home: A Family Tragicomic",
+            "old_price": 56.59,
+            "new_price": 59.82
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-five-love-languages-how-to-express-heartfelt-commitment-to-your-mate_969/index.html",
+            "Title": "The Five Love Languages: How to Express Heartfelt Commitment to Your Mate",
+            "old_price": 31.05,
+            "new_price": 26.61
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-pioneer-woman-cooks-dinnertime-comfort-classics-freezer-food-16-minute-meals-and-other-delicious-ways-to-solve-supper_943/index.html",
+            "Title": "The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!",
+            "old_price": 56.41,
+            "new_price": 48.28
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/we-are-all-completely-beside-ourselves_301/index.html",
+            "Title": "We Are All Completely Beside Ourselves",
+            "old_price": 24.04,
+            "new_price": 26.4
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+            "Title": "The Great Railway Bazaar",
+            "old_price": 31.99,
+            "new_price": 32.49
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/lust-wonder_191/index.html",
+            "Title": "Lust & Wonder",
+            "old_price": 11.87,
+            "new_price": 13.04
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-guns-of-august_254/index.html",
+            "Title": "The Guns of August",
+            "old_price": 15.27,
+            "new_price": 14.83
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-purest-hook-second-circle-tattoos-3_271/index.html",
+            "Title": "The Purest Hook (Second Circle Tattoos #3)",
+            "old_price": 12.25,
+            "new_price": 12.66
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/two-boys-kissing_294/index.html",
+            "Title": "Two Boys Kissing",
+            "old_price": 31.08,
+            "new_price": 29.36
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/done-rubbed-out-reightman-bailey-1_803/index.html",
+            "Title": "Done Rubbed Out (Reightman & Bailey #1)",
+            "old_price": 37.72,
+            "new_price": 45.22
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-man-who-mistook-his-wife-for-a-hat-and-other-clinical-tales_451/index.html",
+            "Title": "The Man Who Mistook His Wife for a Hat and Other Clinical Tales",
+            "old_price": 67.57,
+            "new_price": 57.79
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-45_945/index.html",
+            "Title": "Simulated Book 45",
+            "old_price": 32.16,
+            "new_price": 32.08
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-perfect-play-play-by-play-1_352/index.html",
+            "Title": "The Perfect Play (Play by Play #1)",
+            "old_price": 56.45,
+            "new_price": 62.23
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/112263_583/index.html",
+            "Title": "11/22/63",
+            "old_price": 45.07,
+            "new_price": 51.58
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/fifty-shades-freed-fifty-shades-3_156/index.html",
+            "Title": "Fifty Shades Freed (Fifty Shades #3)",
+            "old_price": 15.36,
+            "new_price": 13.23
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/being-mortal-medicine-and-what-matters-in-the-end_512/index.html",
+            "Title": "Being Mortal: Medicine and What Matters in the End",
+            "old_price": 55.06,
+            "new_price": 47.57
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-sandman-vol-1-preludes-and-nocturnes-the-sandman-volumes-1_79/index.html",
+            "Title": "The Sandman, Vol. 1: Preludes and Nocturnes (The Sandman (volumes) #1)",
+            "old_price": 54.12,
+            "new_price": 58.03
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/saga-volume-3-saga-collected-editions-3_216/index.html",
+            "Title": "Saga, Volume 3 (Saga (Collected Editions) #3)",
+            "old_price": 22.4,
+            "new_price": 23.26
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-tumor_85/index.html",
+            "Title": "The Tumor",
+            "old_price": 41.56,
+            "new_price": 39.64
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/awkward_124/index.html",
+            "Title": "Awkward",
+            "old_price": 38.02,
+            "new_price": 39.48
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/rise-of-the-rocket-girls-the-women-who-propelled-us-from-missiles-to-the-moon-to-mars_213/index.html",
+            "Title": "Rise of the Rocket Girls: The Women Who Propelled Us, from Missiles to the Moon to Mars",
+            "old_price": 39.75,
+            "new_price": 39.24
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-art-of-startup-fundraising_606/index.html",
+            "Title": "The Art of Startup Fundraising",
+            "old_price": 21.0,
+            "new_price": 18.91
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/talking-to-girls-about-duran-duran-one-young-mans-quest-for-true-love-and-a-cooler-haircut_394/index.html",
+            "Title": "Talking to Girls About Duran Duran: One Young Man's Quest for True Love and a Cooler Haircut",
+            "old_price": 26.76,
+            "new_price": 27.33
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/seven-days-in-the-art-world_220/index.html",
+            "Title": "Seven Days in the Art World",
+            "old_price": 52.33,
+            "new_price": 61.59
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/horrible-bear_168/index.html",
+            "Title": "Horrible Bear!",
+            "old_price": 37.52,
+            "new_price": 40.23
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/house-of-lost-worlds-dinosaurs-dynasties-and-the-story-of-life-on-earth_170/index.html",
+            "Title": "House of Lost Worlds: Dinosaurs, Dynasties, and the Story of Life on Earth",
+            "old_price": 43.7,
+            "new_price": 36.96
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-passion-of-dolssa_351/index.html",
+            "Title": "The Passion of Dolssa",
+            "old_price": 28.32,
+            "new_price": 32.68
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+            "Title": "Out of Print: City Lights Spotlight No. 14",
+            "old_price": 53.64,
+            "new_price": 59.02
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/modern-day-fables_565/index.html",
+            "Title": "Modern Day Fables",
+            "old_price": 47.44,
+            "new_price": 52.54
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/frankenstein_20/index.html",
+            "Title": "Frankenstein",
+            "old_price": 38.0,
+            "new_price": 35.57
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-story-of-hong-gildong_84/index.html",
+            "Title": "The Story of Hong Gildong",
+            "old_price": 43.19,
+            "new_price": 39.62
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/kindle-paperwhite-users-guide_103/index.html",
+            "Title": "Kindle Paperwhite User's Guide",
+            "old_price": 34.0,
+            "new_price": 29.35
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/wonder-woman-earth-one-volume-one-wonder-woman-earth-one-1_783/index.html",
+            "Title": "Wonder Woman: Earth One, Volume One (Wonder Woman: Earth One #1)",
+            "old_price": 37.34,
+            "new_price": 29.92
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/friday-night-lights-a-town-a-team-and-a-dream_158/index.html",
+            "Title": "Friday Night Lights: A Town, a Team, and a Dream",
+            "old_price": 51.38,
+            "new_price": 55.94
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-genius-of-birds_843/index.html",
+            "Title": "The Genius of Birds",
+            "old_price": 17.24,
+            "new_price": 18.75
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/better-homes-and-gardens-new-cook-book_423/index.html",
+            "Title": "Better Homes and Gardens New Cook Book",
+            "old_price": 37.46,
+            "new_price": 44.53
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/demigods-magicians-percy-and-annabeth-meet-the-kanes-percy-jackson-kane-chronicles-crossover-1-3_685/index.html",
+            "Title": "Demigods & Magicians: Percy and Annabeth Meet the Kanes (Percy Jackson & Kane Chronicles Crossover #1-3)",
+            "old_price": 37.51,
+            "new_price": 41.44
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/masks-and-shadows_909/index.html",
+            "Title": "Masks and Shadows",
+            "old_price": 65.93,
+            "new_price": 66.13
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/blue-like-jazz-nonreligious-thoughts-on-christian-spirituality_461/index.html",
+            "Title": "Blue Like Jazz: Nonreligious Thoughts on Christian Spirituality",
+            "old_price": 25.77,
+            "new_price": 21.71
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-14th-colony-cotton-malone-11_744/index.html",
+            "Title": "The 14th Colony (Cotton Malone #11)",
+            "old_price": 39.24,
+            "new_price": 41.21
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/night-the-night-trilogy-1_199/index.html",
+            "Title": "Night (The Night Trilogy #1)",
+            "old_price": 13.51,
+            "new_price": 15.36
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/watchmen_579/index.html",
+            "Title": "Watchmen",
+            "old_price": 58.23,
+            "new_price": 58.41
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/thirst_946/index.html",
+            "Title": "Thirst",
+            "old_price": 19.76,
+            "new_price": 17.38
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/cinder-the-lunar-chronicles-1_139/index.html",
+            "Title": "Cinder (The Lunar Chronicles #1)",
+            "old_price": 26.09,
+            "new_price": 24.77
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/i-hate-fairyland-vol-1-madly-ever-after-i-hate-fairyland-compilations-1-5_899/index.html",
+            "Title": "I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5)",
+            "old_price": 23.37,
+            "new_price": 20.21
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/voyager-outlander-3_299/index.html",
+            "Title": "Voyager (Outlander #3)",
+            "old_price": 21.07,
+            "new_price": 24.89
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-hook-up-game-on-1_68/index.html",
+            "Title": "The Hook Up (Game On #1)",
+            "old_price": 36.29,
+            "new_price": 42.42
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/digital-fortress_369/index.html",
+            "Title": "Digital Fortress",
+            "old_price": 58.0,
+            "new_price": 67.71
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/holidays-on-ice_167/index.html",
+            "Title": "Holidays on Ice",
+            "old_price": 51.07,
+            "new_price": 53.09
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/call-the-nurse-true-stories-of-a-country-nurse-on-a-scottish-isle_885/index.html",
+            "Title": "Call the Nurse: True Stories of a Country Nurse on a Scottish Isle",
+            "old_price": 29.14,
+            "new_price": 29.01
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/through-the-woods_772/index.html",
+            "Title": "Through the Woods",
+            "old_price": 25.38,
+            "new_price": 21.44
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/benjamin-franklin-an-american-life_460/index.html",
+            "Title": "Benjamin Franklin: An American Life",
+            "old_price": 48.19,
+            "new_price": 45.55
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-59_959/index.html",
+            "Title": "Simulated Book 59",
+            "old_price": 52.57,
+            "new_price": 62.78
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-travelers_285/index.html",
+            "Title": "The Travelers",
+            "old_price": 13.29,
+            "new_price": 14.92
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-wicked-the-divine-vol-1-the-faust-act-the-wicked-the-divine_86/index.html",
+            "Title": "The Wicked + The Divine, Vol. 1: The Faust Act (The Wicked + The Divine)",
+            "old_price": 36.52,
+            "new_price": 32.71
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-28_928/index.html",
+            "Title": "Simulated Book 28",
+            "old_price": 30.32,
+            "new_price": 27.18
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-35_935/index.html",
+            "Title": "Simulated Book 35",
+            "old_price": 46.79,
+            "new_price": 48.05
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/adultery_586/index.html",
+            "Title": "Adultery",
+            "old_price": 20.88,
+            "new_price": 17.36
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-raven-boys-the-raven-cycle-1_411/index.html",
+            "Title": "The Raven Boys (The Raven Cycle #1)",
+            "old_price": 67.28,
+            "new_price": 73.52
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-art-of-simple-food-notes-lessons-and-recipes-from-a-delicious-revolution_229/index.html",
+            "Title": "The Art of Simple Food: Notes, Lessons, and Recipes from a Delicious Revolution",
+            "old_price": 34.32,
+            "new_price": 38.66
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/lets-pretend-this-never-happened-a-mostly-true-memoir_185/index.html",
+            "Title": "Let's Pretend This Never Happened: A Mostly True Memoir",
+            "old_price": 45.11,
+            "new_price": 53.73
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/best-of-my-love-fools-gold-20_127/index.html",
+            "Title": "Best of My Love (Fool's Gold #20)",
+            "old_price": 27.41,
+            "new_price": 27.77
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/disrupted-my-misadventure-in-the-start-up-bubble_148/index.html",
+            "Title": "Disrupted: My Misadventure in the Start-Up Bubble",
+            "old_price": 15.28,
+            "new_price": 12.99
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/trespassing-across-america-one-mans-epic-never-done-before-and-sort-of-illegal-hike-across-the-heartland_291/index.html",
+            "Title": "Trespassing Across America: One Man's Epic, Never-Done-Before (and Sort of Illegal) Hike Across the Heartland",
+            "old_price": 53.51,
+            "new_price": 56.93
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/balloon-animals_665/index.html",
+            "Title": "Balloon Animals",
+            "old_price": 17.03,
+            "new_price": 20.07
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/scarlett-epstein-hates-it-here_828/index.html",
+            "Title": "Scarlett Epstein Hates It Here",
+            "old_price": 44.72,
+            "new_price": 38.73
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/diary-of-a-minecraft-zombie-book-1-a-scare-of-a-dare-an-unofficial-minecraft-book_99/index.html",
+            "Title": "Diary of a Minecraft Zombie Book 1: A Scare of a Dare (An Unofficial Minecraft Book)",
+            "old_price": 45.33,
+            "new_price": 45.83
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-51_951/index.html",
+            "Title": "Simulated Book 51",
+            "old_price": 56.33,
+            "new_price": 58.73
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-alien-club_569/index.html",
+            "Title": "The Alien Club",
+            "old_price": 59.86,
+            "new_price": 70.98
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/eragon-the-inheritance-cycle-1_153/index.html",
+            "Title": "Eragon (The Inheritance Cycle #1)",
+            "old_price": 43.87,
+            "new_price": 51.4
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/giant-days-vol-2-giant-days-5-8_895/index.html",
+            "Title": "Giant Days, Vol. 2 (Giant Days #5-8)",
+            "old_price": 22.11,
+            "new_price": 24.37
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/cosmos_141/index.html",
+            "Title": "Cosmos",
+            "old_price": 36.17,
+            "new_price": 38.92
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/silence-in-the-dark-logan-point-4_542/index.html",
+            "Title": "Silence in the Dark (Logan Point #4)",
+            "old_price": 52.28,
+            "new_price": 56.73
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/charitys-cross-charles-towne-belles-4_12/index.html",
+            "Title": "Charity's Cross (Charles Towne Belles #4)",
+            "old_price": 41.24,
+            "new_price": 39.57
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/paradise-lost-paradise-1_45/index.html",
+            "Title": "Paradise Lost (Paradise #1)",
+            "old_price": 24.96,
+            "new_price": 26.67
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+            "Title": "Quarter Life Poetry: Poems for the Young, Broke and Hangry",
+            "old_price": 50.89,
+            "new_price": 48.31
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/birdsong-a-story-in-pictures_975/index.html",
+            "Title": "Birdsong: A Story in Pictures",
+            "old_price": 58.58,
+            "new_price": 67.94
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/where-lightning-strikes-bleeding-stars-3_96/index.html",
+            "Title": "Where Lightning Strikes (Bleeding Stars #3)",
+            "old_price": 38.16,
+            "new_price": 37.42
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/left-behind-left-behind-1_529/index.html",
+            "Title": "Left Behind (Left Behind #1)",
+            "old_price": 40.72,
+            "new_price": 36.61
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/travels-with-charley-in-search-of-america_90/index.html",
+            "Title": "Travels with Charley: In Search of America",
+            "old_price": 57.82,
+            "new_price": 47.74
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/dont-be-a-jerk-and-other-practical-advice-from-dogen-japans-greatest-zen-master_890/index.html",
+            "Title": "Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",
+            "old_price": 37.97,
+            "new_price": 30.7
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-beast-black-dagger-brotherhood-14_342/index.html",
+            "Title": "The Beast (Black Dagger Brotherhood #14)",
+            "old_price": 46.08,
+            "new_price": 47.07
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/nightstruck-a-novel_480/index.html",
+            "Title": "Nightstruck: A Novel",
+            "old_price": 50.35,
+            "new_price": 52.13
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-mindfulness-and-acceptance-workbook-for-anxiety-a-guide-to-breaking-free-from-anxiety-phobias-and-worry-using-acceptance-and-commitment-therapy_937/index.html",
+            "Title": "The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy",
+            "old_price": 23.89,
+            "new_price": 19.18
+        }
+    ],
+    "removed": [
+        {
+            "URL": "https://books.toscrape.com/catalogue/what-happened-on-beale-street-secrets-of-the-south-mysteries-2_506/index.html",
+            "Title": "What Happened on Beale Street (Secrets of the South Mysteries #2)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-girl-you-lost_66/index.html",
+            "Title": "The Girl You Lost"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/blood-defense-samantha-brinkman-1_8/index.html",
+            "Title": "Blood Defense (Samantha Brinkman #1)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/el-deafo_691/index.html",
+            "Title": "El Deafo"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/fruits-basket-vol-5-fruits-basket-5_376/index.html",
+            "Title": "Fruits Basket, Vol. 5 (Fruits Basket #5)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/black-butler-vol-1-black-butler-1_130/index.html",
+            "Title": "Black Butler, Vol. 1 (Black Butler #1)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/rat-queens-vol-1-sass-sorcery-rat-queens-collected-editions-1-5_46/index.html",
+            "Title": "Rat Queens, Vol. 1: Sass & Sorcery (Rat Queens (Collected Editions) #1-5)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/proofs-of-god-classical-arguments-from-tertullian-to-barth_538/index.html",
+            "Title": "Proofs of God: Classical Arguments from Tertullian to Barth"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/daredevils_590/index.html",
+            "Title": "Daredevils"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/lila-gilead-3_190/index.html",
+            "Title": "Lila (Gilead #3)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/green-eggs-and-ham-beginner-books-b-16_165/index.html",
+            "Title": "Green Eggs and Ham (Beginner Books B-16)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-emerald-mystery_842/index.html",
+            "Title": "The Emerald Mystery"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/shatter-me-shatter-me-1_53/index.html",
+            "Title": "Shatter Me (Shatter Me #1)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/without-shame_580/index.html",
+            "Title": "Without Shame"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-star-touched-queen_764/index.html",
+            "Title": "The Star-Touched Queen"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-matchmakers-playbook-wingmen-inc-1_850/index.html",
+            "Title": "The Matchmaker's Playbook (Wingmen Inc. #1)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-selfish-gene_81/index.html",
+            "Title": "The Selfish Gene"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/olio_984/index.html",
+            "Title": "Olio"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+            "Title": "You can't bury them all: Poems"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/if-i-gave-you-gods-phone-number-searching-for-spirituality-in-america_564/index.html",
+            "Title": "If I Gave You God's Phone Number....: Searching for Spirituality in America"
+        }
+    ],
+    "new": [
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-61_961/index.html",
+            "Title": "Simulated Book 61",
+            "Category": "Business"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-62_962/index.html",
+            "Title": "Simulated Book 62",
+            "Category": "Business"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-63_963/index.html",
+            "Title": "Simulated Book 63",
+            "Category": "Politics"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-64_964/index.html",
+            "Title": "Simulated Book 64",
+            "Category": "Contemporary"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-65_965/index.html",
+            "Title": "Simulated Book 65",
+            "Category": "Autobiography"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-66_966/index.html",
+            "Title": "Simulated Book 66",
+            "Category": "Business"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-67_967/index.html",
+            "Title": "Simulated Book 67",
+            "Category": "Academic"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-68_968/index.html",
+            "Title": "Simulated Book 68",
+            "Category": "Classics"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-69_969/index.html",
+            "Title": "Simulated Book 69",
+            "Category": "Cultural"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-70_970/index.html",
+            "Title": "Simulated Book 70",
+            "Category": "Classics"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-71_971/index.html",
+            "Title": "Simulated Book 71",
+            "Category": "Fantasy"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-72_972/index.html",
+            "Title": "Simulated Book 72",
+            "Category": "Food and Drink"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-73_973/index.html",
+            "Title": "Simulated Book 73",
+            "Category": "Short Stories"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-74_974/index.html",
+            "Title": "Simulated Book 74",
+            "Category": "Crime"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-75_975/index.html",
+            "Title": "Simulated Book 75",
+            "Category": "Romance"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-76_976/index.html",
+            "Title": "Simulated Book 76",
+            "Category": "Womens Fiction"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-77_977/index.html",
+            "Title": "Simulated Book 77",
+            "Category": "Romance"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-78_978/index.html",
+            "Title": "Simulated Book 78",
+            "Category": "Classics"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-79_979/index.html",
+            "Title": "Simulated Book 79",
+            "Category": "Biography"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-80_980/index.html",
+            "Title": "Simulated Book 80",
+            "Category": "Science"
+        }
+    ],
+    "category_changed": [
+        {
+            "URL": "https://books.toscrape.com/catalogue/girl-online-on-tour-girl-online-2_101/index.html",
+            "Title": "Girl Online On Tour (Girl Online #2)",
+            "old_category": "Young Adult",
+            "new_category": "Cultural"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-star-touched-queen_642/index.html",
+            "Title": "The Star-Touched Queen",
+            "old_category": "Fantasy",
+            "new_category": "Psychology"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-nameless-city-the-nameless-city-1_940/index.html",
+            "Title": "The Nameless City (The Nameless City #1)",
+            "old_category": "Religion",
+            "new_category": "Christian"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/atlas-shrugged_314/index.html",
+            "Title": "Atlas Shrugged",
+            "old_category": "Business",
+            "new_category": "Womens Fiction"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/lumberjanes-vol-1-beware-the-kitten-holy-lumberjanes-1-4_906/index.html",
+            "Title": "Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",
+            "old_category": "Mystery",
+            "new_category": "Romance"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/simulated-book-8_908/index.html",
+            "Title": "Simulated Book 8",
+            "old_category": "Classics",
+            "new_category": "Romance"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/forever-and-forever-the-courtship-of-henry-longfellow-and-fanny-appleton_894/index.html",
+            "Title": "Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton",
+            "old_category": "Historical Fiction",
+            "new_category": "Parenting"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/you-you-1_784/index.html",
+            "Title": "You (You #1)",
+            "old_category": "Thriller",
+            "new_category": "Erotica"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/mans-search-for-meaning_533/index.html",
+            "Title": "Man's Search for Meaning",
+            "old_category": "Nonfiction",
+            "new_category": "Parenting"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/i-am-a-hero-omnibus-volume-1_898/index.html",
+            "Title": "I am a Hero Omnibus Volume 1",
+            "old_category": "Sequential Art",
+            "new_category": "Mystery"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/quiet-the-power-of-introverts-in-a-world-that-cant-stop-talking_208/index.html",
+            "Title": "Quiet: The Power of Introverts in a World That Can't Stop Talking",
+            "old_category": "Default",
+            "new_category": "Crime"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/big-little-lies_129/index.html",
+            "Title": "Big Little Lies",
+            "old_category": "Fiction",
+            "new_category": "Business"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/reasons-to-stay-alive_959/index.html",
+            "Title": "Reasons to Stay Alive",
+            "old_category": "Nonfiction",
+            "new_category": "Business"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/a-fierce-and-subtle-poison_875/index.html",
+            "Title": "A Fierce and Subtle Poison",
+            "old_category": "Young Adult",
+            "new_category": "Short Stories"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/shiver-the-wolves-of-mercy-falls-1_392/index.html",
+            "Title": "Shiver (The Wolves of Mercy Falls #1)",
+            "old_category": "Default",
+            "new_category": "Nonfiction"
+        }
+    ],
+    "availability_changed": [
+        {
+            "URL": "https://books.toscrape.com/catalogue/under-the-banner-of-heaven-a-story-of-violent-faith_295/index.html",
+            "Title": "Under the Banner of Heaven: A Story of Violent Faith"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/beauty-restored-riley-family-legacy-novellas-3_794/index.html",
+            "Title": "Beauty Restored (Riley Family Legacy Novellas #3)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-girl-on-the-train_844/index.html",
+            "Title": "The Girl on the Train"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/death-by-leisure-a-cautionary-tale_516/index.html",
+            "Title": "Death by Leisure: A Cautionary Tale"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/killing-floor-jack-reacher-1_382/index.html",
+            "Title": "Killing Floor (Jack Reacher #1)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+            "Title": "Quarter Life Poetry: Poems for the Young, Broke and Hangry"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/lost-among-the-living_31/index.html",
+            "Title": "Lost Among the Living"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/frostbite-vampire-academy-2_810/index.html",
+            "Title": "Frostbite (Vampire Academy #2)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/the-mirror-the-maze-the-wrath-and-the-dawn-15_73/index.html",
+            "Title": "The Mirror & the Maze (The Wrath and the Dawn #1.5)"
+        },
+        {
+            "URL": "https://books.toscrape.com/catalogue/soldier-talon-3_222/index.html",
+            "Title": "Soldier (Talon #3)"
+        }
+    ]
+}
